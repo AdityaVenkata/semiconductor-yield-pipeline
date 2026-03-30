@@ -1,0 +1,16 @@
+# Databricks
+.databricks/
+*.pyc
+__pycache__/
+
+# Data files (too large for GitHub)
+*.csv
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
